@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 80 50" shape-rendering="crispEdges">
+  <title>A tabby napping on a computer</title>
+  <path fill="#8a938e" opacity=".25" d="M5 46h69v1H5zM14 47h28v1H14zM59 47h11v1H59z"/>
+
+  <!-- Warm grey case and the inset glass of the CRT. -->
+  <path fill="#34363d" d="M17 15h39v1h2v2h1v24h-1v2h-2v1H17v-1h-2V17h1v-1h1z"/>
+  <path fill="#989893" d="M18 16h37v1h2v1h1v23h-1v2h-2v1H18z"/>
+  <path fill="#e6dbc3" d="M17 17h33v1h2v24h-1v1H17v-1h-1V18h1z"/>
+  <path fill="#fff1d5" d="M17 17h32v1H18v23h-2V18h1z"/>
+  <path fill="#beb49f" d="M18 18h32v1H19v18h-1zM17 42h34v1H17zM52 19h1v22h-1z"/>
+  <path fill="#6f6d68" d="M54 29h3v1h-3zM54 31h3v1h-3zM54 33h3v1h-3zM54 35h3v1h-3z"/>
+  <path fill="#43484b" d="M21 19h26v1h2v2h1v13h-1v2h-2v1H21v-1h-2V20h2z"/>
+  <path fill="#1a2e35" d="M22 20h24v1h2v2h1v11h-1v2h-2v1H22v-1h-2V21h2z"/>
+  <path fill="#2a5153" d="M23 22h23v1h1v11h-1v1H22v-1h-1V24h1v-1h1z"/>
+  <path fill="#356564" d="M22 24h1v-1h12v1h-2v1h-2v1h-2v1h-2v1h-2v1h-3z"/>
+  <path fill="#bef0c6" d="M25 26h2v1h1v1h1v1h-1v1h-1v1h-2v-1h1v-1h1v-1h-1v-1h-1zM31 30h5v1h-5z"/>
+  <path fill="#615f5c" d="M21 40h7v1h-7zM44 39h5v2h-5z"/>
+  <path fill="#aada82" d="M45 39h2v1h-2z"/>
+
+  <!-- Sleeping tabby, front paws and a striped tail. -->
+  <path fill="#403839" d="M17 5h2v1h2v1h2V6h4V5h2V4h2v4h1V7h3V6h3V5h10v1h3v1h2v2h2v2h1v2h2v2h1v7h-1v2h-3v-1h-1v-6h-2v-1H39v1h-2v1h-4v-1h-2v-1h-3v2h-6v-1h-4v-1h-2v-2h-1v-3h1V9h1z"/>
+  <path fill="#d9884d" d="M18 6h1v1h2v1h3V7h4V6h2v4h2V9h2V8h2V7h3V6h8v1h4v1h1v2h2v2h1v2h2v1h1v7h-1v1h-2v-7h-2v-1H38v1h-6v-1H18v-1h-2v-3h1V9h1z"/>
+  <path fill="#f6b765" d="M34 9h2V8h3V7h8v1h3v1h2v2h1v2H35v1h-3v-3h2zM18 7h1v1h2v1h2V8h5V7h1v3h1v3h-2v1H17v-3h1z"/>
+  <path fill="#b9673f" d="M22 8h1v2h-1zM25 7h1v3h-1zM38 7h2v3h-1v1h-1zM43 6h2v3h-1v2h-1zM48 7h2v3h-1v1h-1zM55 15h3v2h-3zM55 19h3v1h-3z"/>
+  <path fill="#ffe2ae" d="M17 13h3v-1h2v1h2v-1h2v1h3v1h-2v1h-9v-1h-1zM23 15h4v2h-4zM33 14h4v2h-1v1h-3zM55 21h3v1h-1v1h-2z"/>
+  <path fill="#473735" d="M18 11h3v1h-3zM25 11h3v1h-3zM22 13h2v1h-2zM30 10h1v3h-1zM29 13h1v1h-1zM32 14h1v1h-1z"/>
+  <path fill="#e69172" d="M18 8h1v2h-1zM28 8h1v1h-1zM17 12h2v1h-2zM27 12h2v1h-2z"/>
+  <path fill="#789b93" d="M10 6h3v2h-1v1h1v1h-3V8h1V7h-1zM4 1h4v2H7v1H6v1h2v1H4V4h1V3h1V2H4z"/>
+
+  <!-- A small succulent. -->
+  <path fill="#3b4b40" d="M64 37v-3h-2v-2h-1v-4h3v1h1v-4h1v-2h3v2h1v5h2v-1h3v4h-1v2h-2v1h-2v2z"/>
+  <path fill="#709773" d="M66 26h1v-2h1v2h1v5h-1v4h-1v-4h-1zM62 29h2v2h2v4h-1v-2h-2v-2h-1zM70 32h2v-2h2v3h-2v2h-3v-2h1z"/>
+  <path fill="#a6bd83" d="M66 26h1v4h-1zM62 29h2v1h-2zM71 32h2v1h-2z"/>
+  <path fill="#403839" d="M61 36h13v4h-1v4h-1v2H63v-2h-1v-4h-1z"/>
+  <path fill="#bc6d53" d="M62 37h11v2H62zM63 40h9v4h-1v1h-7v-1h-1z"/>
+  <path fill="#eda573" d="M62 37h8v1h-8zM63 40h6v4h-5v-1h-1z"/>
+
+  <!-- Keyboard. -->
+  <path fill="#36383e" d="M13 42h28v1h2v1h1v3H9v-3h2v-1h2z"/>
+  <path fill="#aba99e" d="M13 43h28v1h1v1h1v1H10v-1h2v-1h1z"/>
+  <path fill="#f1e6cd" d="M13 43h27v1h1v1H11v-1h2z"/>
+  <path fill="#908d83" d="M15 43h1v1h-1zM19 43h1v1h-1zM23 43h1v1h-1zM27 43h1v1h-1zM31 43h1v1h-1zM35 43h1v1h-1zM17 44h1v1h-1zM33 44h1v1h-1z"/>
+</svg>
