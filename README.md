@@ -5,6 +5,8 @@
 ## 视觉与运动
 
 <p align="center">
+<a href="https://github.com/Yummybiu/pondscope"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pondscope-night.svg"><img width="380" src="./assets/pondscope.svg" alt="PondScope · 视频分割与掩码延迟，查看项目源码"></picture></a>
+<a href="https://yummybiu.github.io/pondscope/?lang=zh"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pond-play-night.svg"><img width="380" src="./assets/pond-play.svg" alt="在线体验 PondScope，拖动时间轴观察遮挡和延迟"></picture></a>
 <a href="https://github.com/Yummybiu/motion-evidence"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/motion-evidence-night.svg"><img width="380" src="./assets/motion-evidence.svg" alt="Motion Evidence · 视频问答与人体运动预测"></picture></a>
 <a href="https://github.com/Yummybiu/SpatialGraft"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/SpatialGraft-night.svg"><img width="380" src="./assets/SpatialGraft.svg" alt="SpatialGraft · 左右互换，模型能读懂方位吗？"></picture></a>
 <a href="https://github.com/Yummybiu/micro-action-fusion"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/micro-action-fusion-night.svg"><img width="380" src="./assets/micro-action-fusion.svg" alt="Micro-Action Fusion · 按身体部位融合微动作分类结果"></picture></a>
